@@ -1,0 +1,28 @@
+{
+  "trained_at": "2026-06-02T12:15:36.837088",
+  "sha256": "0c9c0a962b052531a623f24e9b7a227ea1c9b821927493f985ce097423b0cab3",
+  "source_data": "NYC TLC Green Taxi Trip Records, January 2024",
+  "training_rows": 4949,
+  "test_rows": 1463,
+  "zones_modeled": 12,
+  "metrics": {
+    "rmse": 3.0479,
+    "mae": 2.0084,
+    "mape": 55.2499
+  },
+  "top_zones": [
+    "East Harlem North",
+    "East Harlem South",
+    "Central Park",
+    "Forest Hills",
+    "Morningside Heights",
+    "Central Harlem",
+    "Elmhurst",
+    "Fort Greene",
+    "Downtown Brooklyn/MetroTech",
+    "Astoria",
+    "Washington Heights South",
+    "Jamaica"
+  ],
+  "anomaly_rate": 0.0301
+}

@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+data/raw/*.parquet
+data/raw/weather_hourly.csv
+monitoring/*.log
+
+.env
+.DS_Store
+Thumbs.db
